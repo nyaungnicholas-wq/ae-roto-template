@@ -1,0 +1,5 @@
+# Generated projects and renders — rebuild with Build_On_Plate.jsx
+out/
+
+# Run logs written by the .jsx scripts
+*.log
