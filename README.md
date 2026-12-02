@@ -2,6 +2,18 @@
 
 One-click Roto Brush 2 rotoscoping project builder. Creates folders, comps, a four-tier matte merge, a QC harness, and README guide layers. It builds **deterministic structure only** — no Roto Brush strokes, propagation, freezing, or Levels channel dropdown are scripted. An empty "Roto Brush & Refine Edge" effect is meaningless without painted strokes and would be false automation; the Levels channel dropdown index is not stable across AE builds. Both are documented in README guide layers for the human artist.
 
+## Quick start
+
+You need Adobe After Effects 2026. Node 18+ is only needed to run the test harness.
+
+1. Click **Use this template** (or download the ZIP) and unzip it anywhere.
+2. In After Effects, open or create a project and select the comp that holds your plate.
+3. Choose **File > Scripts > Run Script File...** and pick `Build_Roto_Template.jsx`.
+4. Enter a shot name. The script builds the `<SHOT>_ROTO` folder tree and comps, sized to your footage.
+5. Follow the README guide layers inside the comps to paint and refine the matte.
+
+To build headlessly against real footage instead, set the plate path in `plate.config.json` and run `Build_On_Plate.jsx`.
+
 ## Files
 
 | File | What it does |
@@ -48,3 +60,6 @@ ROTO_MASTER stacks GARBAGE_DOWN using Stencil Alpha, then PROBLEM_FIX and ROTO_E
 - Work Roto Brush at 8 bpc; the builder warns if the project bit depth is higher.
 
 Both verification tiers must pass before shipping a rotoscoped shot to downstream.
+## License
+
+MIT, see [LICENSE](LICENSE). If this template saves you a roto setup, a star helps other artists find it.
