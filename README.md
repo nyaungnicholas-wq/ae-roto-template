@@ -60,6 +60,7 @@ ROTO_MASTER stacks GARBAGE_DOWN using Stencil Alpha, then PROBLEM_FIX and ROTO_E
 - Work Roto Brush at 8 bpc; the builder warns if the project bit depth is higher.
 
 Both verification tiers must pass before shipping a rotoscoped shot to downstream.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). If this template saves you a roto setup, a star helps other artists find it.
