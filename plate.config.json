@@ -1,5 +1,5 @@
 {
-  "plate": "C:path\toyourplate.mp4",
+  "plate": "C:/path/to/your/plate.mp4",
   "shot": "SH010",
-  "out": "C:path\tooutputSH010_ROTO.aep"
+  "out": "C:/path/to/output/SH010_ROTO.aep"
 }
