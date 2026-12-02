@@ -1,0 +1,14 @@
+name: test
+on: [push, pull_request]
+jobs:
+  harness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Mock-DOM harness passes on the builder
+        run: node test_roto_template.js
+      - name: Harness still fails the pre-fix control
+        run: "! node test_roto_template.js control_original.jsx"
